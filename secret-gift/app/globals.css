@@ -207,7 +207,7 @@ body {
 .credit {
   position: fixed;
   right: 18px;
-  bottom: 14px;
+  bottom: calc(min(46vw, 60vh) + 12px);
   z-index: 2;
   font-family: var(--font-cormorant), serif;
   font-size: clamp(1rem, 3.2vw, 1.25rem);
@@ -223,6 +223,9 @@ body {
   }
   .flowers {
     height: 58vw;
+  }
+  .credit {
+    bottom: calc(min(58vw, 60vh) + 12px);
   }
   .messageBox p {
     letter-spacing: 0.08em;
