@@ -210,9 +210,10 @@ body {
   bottom: 14px;
   z-index: 2;
   font-family: var(--font-cormorant), serif;
-  font-size: clamp(0.75rem, 2.4vw, 0.95rem);
+  font-size: clamp(1rem, 3.2vw, 1.25rem);
   letter-spacing: 0.1em;
-  color: #7d746f;
+  color: #000;
+  font-weight: 700;
   text-align: right;
 }
 
